@@ -40,7 +40,8 @@ export type DiveDocumentType =
   | 'PassportCard'
   | 'GreenCard'
   | 'EmploymentAuthorization'
-  | 'InternationalId';
+  | 'InternationalId'
+  | 'IC';
 
 export interface DiveCaptureStepMode {
   uploader: boolean;
